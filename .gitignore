@@ -1,0 +1,15 @@
+.DS_Store
+__pycache__/
+.ipynb_checkpoints/
+.venv/
+venv/
+env/
+*.pyc
+
+# Local scratch space
+work/
+scratch/
+tmp/
+
+# Generated exports that are easy to recreate can go here later.
+outputs/tmp/
