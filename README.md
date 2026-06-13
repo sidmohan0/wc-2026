@@ -22,4 +22,8 @@ The current model direction is a regularized W-D-L logistic model trained on his
 
 The notebooks are currently optimized for Google Colab. Upload or place `data/archive.zip` where the notebook expects it, then run the notebook cells top to bottom.
 
-Before publishing widely, this repo should get a cleaner run script, a documented environment, and a license decision for code and written content.
+Before publishing widely, this repo should get a cleaner run script and a documented environment.
+
+## License
+
+MIT. See `LICENSE`.
